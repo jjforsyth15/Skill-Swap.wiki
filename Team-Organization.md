@@ -3,3 +3,7 @@
 4. Our project is called Skill Swap. Attached is an image of our project proposal which includes a summary of our project:
 
 [Skill Swap (project proposal).pdf](https://github.com/user-attachments/files/22164609/Skill.Swap.project.proposal.pdf)
+
+
+Front End: Talin, Viet, Sako
+Back End: Justin, Joseph
